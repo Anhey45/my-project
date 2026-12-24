@@ -256,9 +256,9 @@ int main(int argc, char* argv[]) {
     // Locate payload DLL
     char our_exe[MAX_PATH]; GetModuleFileNameA(nullptr, our_exe, MAX_PATH);
     auto our_dir = std::filesystem::path(our_exe).parent_path();
-    auto dll_path = our_dir / "genshin_cheat.dll";
+    auto dll_path = our_dir / "ArkhanImpact.dll";
     if (!std::filesystem::exists(dll_path)) {
-        say("[!] genshin_cheat.dll not found: %s", dll_path.string().c_str());
+        say("[!] ArkhanImpact.dll not found: %s", dll_path.string().c_str());
         system("pause"); return 3;
     }
 
