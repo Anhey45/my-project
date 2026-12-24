@@ -246,7 +246,7 @@ int main(int argc, char* argv[]) {
     for (int i = 0; i < argc; ++i) say("  argv[%d] = %s", i, argv[i]);
     if (!is_admin()) { say("[!] please run as administrator"); system("pause"); return 1; }
 
-    const char* default_path = "C:\\games\\HoYoPlay\\games\\Genshin Impact game\\GenshinImpact.exe";
+    const char* default_path = "D:\\Genshin\\HoYoPlay\\games\\Genshin Impact game\\GenshinImpact.exe;
     std::string game_path = (argc > 1) ? argv[1] : default_path;
     if (GetFileAttributesA(game_path.c_str()) == INVALID_FILE_ATTRIBUTES) {
         say("[!] game .exe not found: %s", game_path.c_str()); system("pause"); return 2;
