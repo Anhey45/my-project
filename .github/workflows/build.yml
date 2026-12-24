@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: microsoft/setup-msbuild@v2
-      - run: msbuild Injector.vcxproj /p:Configuration=Release /p:Platform=x64
+      - run: msbuild Injector.vcxproj /p:Configuration=Release /p:Platform=x64 /p:PostBuildEventUseInBuild=false
       - uses: actions/upload-artifact@v4
         with:
           name: Injector-x64
